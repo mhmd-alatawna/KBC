@@ -1,0 +1,8 @@
+# Local environments and IDE files
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+
+# Local only: files taken out of the project
+_archive/

@@ -1,0 +1,6 @@
+# AppWorld's clone, made by setup.sh. Its unpacked code must stay private: never commit it.
+# Only appworld/.gitkeep is tracked, so the empty folder exists in fresh clones.
+appworld/
+
+__pycache__/
+.pytest_cache/

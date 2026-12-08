@@ -1,0 +1,2 @@
+# Shell scripts keep LF line endings, so they run in Linux/WSL even when cloned on Windows
+*.sh text eol=lf

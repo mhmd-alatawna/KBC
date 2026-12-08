@@ -1,0 +1,13 @@
+# Dependency pins that make AppWorld (GitHub main) install and pass its checks.
+# Source: a working WSL2 install (friend's AppWorld_Setup guide). The newest
+# releases (pydantic 2.14.x, fastapi 0.165.x, sqlmodel 0.0.50) caused
+# compatibility problems there. Checked to resolve with prebuilt wheels on
+# Linux (Python 3.12) and Windows (Python 3.13/3.14).
+pydantic==2.13.4
+fastapi==0.154.0
+sqlmodel==0.0.44
+# fastapi 0.154.0 calls opentelemetry._logs.get_logger(name, version, provider, ...)
+# positionally; opentelemetry-api 1.46.0 made those arguments keyword-only, so every
+# API request fails with "get_logger() takes 1 positional argument". 1.45.3 is the
+# last compatible release (verified: 147/147 train+dev tasks pass).
+opentelemetry-api==1.45.3
